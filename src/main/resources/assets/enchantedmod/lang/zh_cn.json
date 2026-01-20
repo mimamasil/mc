@@ -1,0 +1,55 @@
+{
+  "enchantment.enchantedmod.experience_gain": "经验获取",
+  "enchantment.enchantedmod.experience_gain.desc": "攻击生物时获得经验值奖励",
+  "enchantment.enchantedmod.power_boost": "力量增强",
+  "enchantment.enchantedmod.power_boost.desc": "根据物品上所有附魔等级总和增加攻击力",
+  "enchantment.enchantedmod.armor_reinforcement": "护甲强化",
+  "enchantment.enchantedmod.armor_reinforcement.desc": "根据物品上所有附魔等级总和增加护甲和护甲韧性",
+  "enchantment.enchantedmod.auto_release": "自动射击",
+  "enchantment.enchantedmod.auto_release.desc": "弓蓄力满后自动释放,无需松开右键",
+  "enchantment.enchantedmod.quick_draw": "快速拉弓",
+  "enchantment.enchantedmod.quick_draw.desc": "减少弓的蓄力时间,更快达到满蓄力效果",
+  
+  "item.enchantedmod.blood_suppression_necklace": "血压项链",
+  "item.enchantedmod.blood_suppression_necklace.tooltip": "将生命值锁定在1点，无法恢复生命值",
+  
+  "item.enchantedmod.exp_seed": "经验之种",
+  "item.enchantedmod.exp_seed.tooltip1": "蓄积着神秘的经验能量",
+  "item.enchantedmod.exp_seed.tooltip2": "可用于合成命定模板或作为镶嵌催化剂",
+  
+  "item.enchantedmod.exp_magnet": "经验收集器",
+  "item.enchantedmod.exp_magnet.tooltip1": "能够收集和导引经验能量",
+  "item.enchantedmod.exp_magnet.tooltip2": "用于镶嵌到命定装备中激活功能",
+  
+  "item.enchantedmod.cursed_template": "命定模板",
+  "item.enchantedmod.cursed_template.upgrade": "命定升级",
+  "item.enchantedmod.cursed_template.applies_to": "可附魔装备",
+  "item.enchantedmod.cursed_template.ingredients": "经验之种",
+  "item.enchantedmod.cursed_template.base_slot": "放入可附魔的装备",
+  "item.enchantedmod.cursed_template.additions_slot": "放入经验之种",
+  "item.enchantedmod.cursed_template.warning": "警告：转化后装备将无法恢复！",
+  
+  "item.enchantedmod.purifying_cloth": "净化之布",
+  "item.enchantedmod.purifying_cloth.tooltip1": "神圣的布料，可以解除命定装备的诅咒",
+  "item.enchantedmod.purifying_cloth.tooltip2": "消耗 %d 级经验",
+  "item.enchantedmod.purifying_cloth.usage": "在物品栏中拿起此物品，右键点击命定装备",
+  "item.enchantedmod.purifying_cloth.not_enough_exp": "需要至少 %d 级经验才能净化",
+  "item.enchantedmod.purifying_cloth.success": "装备已被净化，诅咒解除！",
+  
+  "item.enchantedmod.cursed_prefix": "命定的",
+  
+  "tooltip.enchantedmod.cursed_mark": "§4[诅咒：命定之槽]",
+  "tooltip.enchantedmod.cursed_tier": "等级: %d / %d",
+  "tooltip.enchantedmod.cursed_exp": "经验: %d / %d",
+  "tooltip.enchantedmod.cursed_maxed": "经验已饱和",
+  "tooltip.enchantedmod.cursed_bonuses": "命定加成:",
+  "tooltip.enchantedmod.projectile_speed": "弹射物速度",
+  "tooltip.enchantedmod.draw_speed": "拉弓速度",
+  "tooltip.enchantedmod.trident_charge": "三叉戟蓄力",
+  "tooltip.enchantedmod.cursed_bound": "已绑定 - 不可丢弃、死亡不掉落",
+  "tooltip.enchantedmod.cursed_inactive": "未激活 - 需要镶嵌经验收集器",
+  "tooltip.enchantedmod.cursed_how_to_activate": "在锻造台中: 经验之种 + 命定装备 + 经验收集器",
+  
+  "message.enchantedmod.cursed_upgrade": "命定装备升级到 Tier %d！",
+  "message.enchantedmod.cursed_bound_to_you": "命定装备已与你绑定！"
+}

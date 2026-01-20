@@ -1,0 +1,52 @@
+{
+  "enchantment.enchantedmod.experience_gain": "Experience Gain",
+  "enchantment.enchantedmod.experience_gain.desc": "Gain experience points when attacking mobs",
+  "enchantment.enchantedmod.power_boost": "Power Boost",
+  "enchantment.enchantedmod.power_boost.desc": "Increases attack damage based on total enchantment levels on item",
+  "enchantment.enchantedmod.armor_reinforcement": "Armor Reinforcement",
+  "enchantment.enchantedmod.armor_reinforcement.desc": "Increases armor and armor toughness based on total enchantment levels on item",
+  "enchantment.enchantedmod.auto_release": "Auto Release",
+  "enchantment.enchantedmod.auto_release.desc": "Automatically releases arrow when bow is fully charged",
+  "enchantment.enchantedmod.quick_draw": "Quick Draw",
+  "enchantment.enchantedmod.quick_draw.desc": "Reduces bow charge time to reach full power faster",
+  
+  "item.enchantedmod.blood_suppression_necklace": "Blood Suppression Necklace",
+  "item.enchantedmod.blood_suppression_necklace.tooltip": "Locks health at 1 point, prevents all healing",
+  
+  "item.enchantedmod.exp_seed": "Experience Seed",
+  "item.enchantedmod.exp_seed.tooltip1": "Contains mysterious experience energy",
+  "item.enchantedmod.exp_seed.tooltip2": "Used to craft Cursed Template or as embedding catalyst",
+  
+  "item.enchantedmod.exp_magnet": "Experience Magnet",
+  "item.enchantedmod.exp_magnet.tooltip1": "Capable of collecting and directing experience energy",
+  "item.enchantedmod.exp_magnet.tooltip2": "Used to embed into Cursed Equipment to activate",
+  
+  "item.enchantedmod.cursed_template": "Cursed Template",
+  "item.enchantedmod.cursed_template.upgrade": "Cursed Upgrade",
+  "item.enchantedmod.cursed_template.applies_to": "Enchantable Equipment",
+  "item.enchantedmod.cursed_template.ingredients": "Experience Seed",
+  "item.enchantedmod.cursed_template.base_slot": "Place enchantable equipment",
+  "item.enchantedmod.cursed_template.additions_slot": "Place Experience Seed",
+  "item.enchantedmod.cursed_template.warning": "Warning: Equipment cannot be restored after transformation!",
+  
+  "item.enchantedmod.purifying_cloth": "Purifying Cloth",
+  "item.enchantedmod.purifying_cloth.tooltip1": "Holy fabric that can remove curses from Cursed Equipment",
+  "item.enchantedmod.purifying_cloth.tooltip2": "Costs %d experience levels",
+  "item.enchantedmod.purifying_cloth.usage": "Pick up in inventory, right-click on Cursed Equipment",
+  "item.enchantedmod.purifying_cloth.not_enough_exp": "Need at least %d experience levels to purify",
+  "item.enchantedmod.purifying_cloth.success": "Equipment purified, curse removed!",
+  
+  "item.enchantedmod.cursed_prefix": "Cursed ",
+  
+  "tooltip.enchantedmod.cursed_mark": "\u00a74[Curse: Destined Slot]",
+  "tooltip.enchantedmod.cursed_tier": "Tier: %d / %d",
+  "tooltip.enchantedmod.cursed_exp": "Experience: %d / %d",
+  "tooltip.enchantedmod.cursed_maxed": "Experience Saturated",
+  "tooltip.enchantedmod.cursed_bonuses": "Cursed Bonuses:",
+  "tooltip.enchantedmod.cursed_bound": "Bound - Cannot be dropped, kept on death",
+  "tooltip.enchantedmod.cursed_inactive": "Inactive - Requires Experience Magnet embedding",
+  "tooltip.enchantedmod.cursed_how_to_activate": "At Smithing Table: Exp Seed + Cursed Equipment + Exp Magnet",
+  
+  "message.enchantedmod.cursed_upgrade": "Cursed Equipment upgraded to Tier %d!",
+  "message.enchantedmod.cursed_bound_to_you": "Cursed Equipment has bound to you!"
+}

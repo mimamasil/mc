@@ -1,0 +1,54 @@
+package com.enchantment.handler;
+
+import com.enchantment.bean.curios.HealthLockNecklace;
+import net.minecraft.world.entity.player.Player;
+import net.minecraftforge.event.entity.living.LivingHealEvent;
+import net.minecraftforge.event.entity.living.LivingEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import top.theillusivec4.curios.api.CuriosApi;
+
+/**
+ * 生命锁定处理器
+ * 负责处理生命锁定项链的效果
+ */
+@Mod.EventBusSubscriber(modid = "enchantedmod")
+public class HealthLockHandler {
+
+    /**
+     * 每Tick检查玩家血量，如果佩戴生命锁定项链则锁定在1点
+     */
+    @SubscribeEvent
+    public static void onLivingUpdate(LivingEvent.LivingTickEvent event) {
+        if (!(event.getEntity() instanceof Player player)) return;
+        if (player.level().isClientSide) return;
+
+        if (hasHealthLockNecklace(player)) {
+            // 如果血量大于1，强制设置为1
+            if (player.getHealth() > 1.0F) {
+                player.setHealth(1.0F);
+            }
+        }
+    }
+
+    /**
+     * 取消所有治疗效果（如果佩戴生命锁定项链）
+     */
+    @SubscribeEvent
+    public static void onLivingHeal(LivingHealEvent event) {
+        if (!(event.getEntity() instanceof Player player)) return;
+
+        if (hasHealthLockNecklace(player)) {
+            // 取消治疗事件
+            event.setCanceled(true);
+        }
+    }
+
+    /**
+     * 检查玩家是否佩戴生命锁定项链
+     */
+    private static boolean hasHealthLockNecklace(Player player) {
+        return CuriosApi.getCuriosHelper().findFirstCurio(player, stack -> 
+            stack.getItem() instanceof HealthLockNecklace).isPresent();
+    }
+}
