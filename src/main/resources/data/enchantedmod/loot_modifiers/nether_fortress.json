@@ -1,0 +1,30 @@
+{
+  "type": "enchantedmod:treasure_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/nether_bridge"
+    }
+  ],
+  "entries": [
+    {
+      "type": "ENCHANTED_BOOK",
+      "enchantments": [
+        "enchantedmod:experience_gain",
+        "enchantedmod:armor_reinforcement",
+        "enchantedmod:power_boost"
+      ],
+      "level_min": 1,
+      "level_max": 3,
+      "weight": 2.0
+    },
+    {
+      "type": "ITEM",
+      "item": "minecraft:gold_ingot",
+      "count_min": 4,
+      "count_max": 12,
+      "weight": 1.0
+    }
+  ],
+  "chance": 0.35
+}

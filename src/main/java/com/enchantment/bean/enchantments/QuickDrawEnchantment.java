@@ -13,6 +13,21 @@ import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentCategory;
 import net.minecraftforge.registries.ForgeRegistries;
 
+/**
+ * 快速拉弓附魔 - 弓类专属
+ * 
+ * 【特有机制】
+ * 加快拉弓蓄力速度，让箭矢更快达到满蓄力状态。
+ * 每级提供固定百分比的拉弓速度加成。
+ * 
+ * 【与自动释放的配合】
+ * 快速拉弓减少蓄力时间 → 自动释放更快触发
+ * 两者配合可实现"速射"效果。
+ * 
+ * 【核心逻辑位置】
+ * 实际拉弓速度修改逻辑在 QuickDrawHandler 类中处理。
+ * 本类只定义附魔属性和兼容性检查。
+ */
 public class QuickDrawEnchantment extends Enchantment {
 
     public QuickDrawEnchantment() {
@@ -31,7 +46,7 @@ public class QuickDrawEnchantment extends Enchantment {
 
     @Override
     public int getMaxCost(int level) {
-        return this.getMinCost(level) + 30;
+        return getMinCost(level) + 30;
     }
 
     @Override
@@ -65,6 +80,9 @@ public class QuickDrawEnchantment extends Enchantment {
         return isItemInCompatibleList(stack);
     }
 
+    /**
+     * 检查物品是否在配置的兼容列表中
+     */
     private boolean isItemInCompatibleList(ItemStack stack) {
         ResourceLocation itemId = ForgeRegistries.ITEMS.getKey(stack.getItem());
         if (itemId == null) {
@@ -78,11 +96,9 @@ public class QuickDrawEnchantment extends Enchantment {
     @Override
     public Component getFullname(int level) {
         MutableComponent component = Component.translatable("enchantment." + EnchantedMod.MODID + ".quick_draw");
-        
         if (level != 1 || this.getMaxLevel() != 1) {
             component.append(Component.literal(" ")).append(Component.translatable("enchantment.level." + level));
         }
-        
         return component.withStyle(ChatFormatting.AQUA);
     }
 }

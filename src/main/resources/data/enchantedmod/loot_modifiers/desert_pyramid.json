@@ -1,0 +1,37 @@
+{
+  "type": "enchantedmod:treasure_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/desert_pyramid"
+    }
+  ],
+  "entries": [
+    {
+      "type": "ENCHANTED_BOOK",
+      "enchantments": [
+        "enchantedmod:experience_gain",
+        "enchantedmod:armor_reinforcement",
+        "enchantedmod:power_boost"
+      ],
+      "level_min": 3,
+      "level_max": 3,
+      "weight": 1.0
+    },
+    {
+      "type": "ITEM",
+      "item": "minecraft:emerald",
+      "count_min": 2,
+      "count_max": 6,
+      "weight": 1.0
+    },
+    {
+      "type": "ITEM",
+      "item": "minecraft:golden_apple",
+      "count_min": 1,
+      "count_max": 2,
+      "weight": 0.3
+    }
+  ],
+  "chance": 0.25
+}

@@ -1,5 +1,19 @@
 package com.enchantment.handler;
 
+/**
+ * 自动释放处理器
+ * 
+ * 【功能】
+ * 当玩家持有带自动释放附魔的弓拉满弦时，自动释放箭矢。
+ * 
+ * 【配合效果】
+ * 与快速拉弓附魔配合：快速拉弓减少蓄力时间 → 自动释放更快触发
+ * 
+ * 【实现原理】
+ * 监听 PlayerTickEvent，检测玩家使用弓的时长，
+ * 当达到满蓄力时间（20 tick，可被快速拉弓缩短）时调用 releaseUsingItem()
+ */
+
 import com.enchantment.common.ModEnchantments;
 import com.enchantment.config.EnchantmentConfig;
 import net.minecraft.resources.ResourceLocation;
@@ -28,7 +42,7 @@ public class AutoReleaseHandler {
 
         ItemStack mainHandItem = player.getMainHandItem();
         
-        if (player.isUsingItem() && mainHandItem == player.getUseItem()) {
+        if (player.isUsingItem() && isCompatibleItem(player.getUseItem())) {
             int autoReleaseLevel = EnchantmentHelper.getItemEnchantmentLevel(
                 ModEnchantments.AUTO_RELEASE.get(), mainHandItem);
             

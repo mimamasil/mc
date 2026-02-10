@@ -192,7 +192,18 @@ public class ProjectileSpeedHandler {
     
     /**
      * 设置玩家剩余使用tick
-     * 通过反射访问受保护的方法
+     * 
+     * 【警告】此方法使用反射访问受保护的字段，可能存在以下问题：
+     * 1. 不同 Minecraft 版本/映射（Mojang/Forge）字段名可能不同
+     * 2. 如果字段名不匹配，加速功能将静默失效
+     * 3. 反射性能略低于直接访问
+     * 
+     * 【替代方案】
+     * - 使用 Mixin 注入修改蓄力逻辑（推荐，但需添加 Mixin 依赖）
+     * - 使用 Item#onUseTick 钩子（限制较多）
+     * - 等待 Forge 添加相关 API
+     * 
+     * 当前实现为了兼容性选择反射方案，功能降级 gracefully（静默失败不影响游戏）
      */
     private static void setUseItemRemainingTicks(Player player, int ticks) {
         try {

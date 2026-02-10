@@ -4,8 +4,7 @@ package com.enchantment.handler;
 import com.enchantment.bean.enchantments.ArmorReinforcementEnchantment;
 import com.enchantment.bean.enchantments.PowerBoostEnchantment;
 import com.enchantment.common.ModEnchantments;
-import com.enchantment.config.EnchantmentConfig;
-import com.enchantment.utils.utils;
+import com.enchantment.utils.Utils;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
@@ -23,7 +22,7 @@ public class TooltipHandler {
                 ModEnchantments.ARMOR_REINFORCEMENT.get(), stack);
         int power_level =EnchantmentHelper.getItemEnchantmentLevel(ModEnchantments.POWER_BOOST.get(),stack);
         // 计算总附魔等级
-        int totalLevel = utils.getTotalEnchantmentLevel(stack);
+        int totalLevel = Utils.getTotalEnchantmentLevel(stack);
         if (armor_level > 0) {
             // 使用与实际效果相同的计算公式来显示
             double armorBonus = ArmorReinforcementEnchantment.calculateArmorBonus(armor_level, totalLevel);

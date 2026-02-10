@@ -4,7 +4,7 @@ package com.enchantment.handler;
 import com.enchantment.bean.enchantments.ArmorReinforcementEnchantment;
 import com.enchantment.bean.enchantments.PowerBoostEnchantment;
 import com.enchantment.common.ModEnchantments;
-import com.enchantment.utils.utils;
+import com.enchantment.utils.Utils;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -104,7 +104,7 @@ public class EquipmentHandler {
     public static void applyAttackBonus(ItemStack stack, Player player, EquipmentSlot slot, int level) {
         if (level <= 0) return;
 
-        int totalLevel = utils.getTotalEnchantmentLevel(stack);
+        int totalLevel = Utils.getTotalEnchantmentLevel(stack);
         if (totalLevel <= 0) return;
 
         double bonus = PowerBoostEnchantment.calculateAttackBonus(level, totalLevel);
@@ -135,7 +135,7 @@ public class EquipmentHandler {
     public static void applyArmorBonuses(ItemStack stack, Player player, EquipmentSlot slot, int level) {
         if (level <= 0) return;
 
-        int totalLevel = utils.getTotalEnchantmentLevel( stack);
+        int totalLevel = Utils.getTotalEnchantmentLevel( stack);
         if (totalLevel <= 0) return;
 
         // 计算加成值

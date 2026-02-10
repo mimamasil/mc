@@ -7,6 +7,7 @@ import com.enchantment.crafting.CursedSmithingRecipe;
 import com.enchantment.crafting.EmbedSmithingRecipe;
 import com.enchantment.handler.AutoReleaseHandler;
 import com.enchantment.handler.CursedEquipmentHandler;
+import com.enchantment.loot.ModLootModifiers;
 import com.enchantment.network.ModNetworking;
 import net.minecraftforge.fml.ModLoadingContext;
 import com.mojang.logging.LogUtils;
@@ -53,6 +54,9 @@ public class EnchantedMod {
         // 注册配方序列化器
         CursedSmithingRecipe.RECIPE_SERIALIZERS.register(modEventBus);
         EmbedSmithingRecipe.RECIPE_SERIALIZERS.register(modEventBus);
+        
+        // 注册战利品修改器
+        ModLootModifiers.register(modEventBus);
 
         // 注册服务器和游戏事件
         MinecraftForge.EVENT_BUS.register(this);

@@ -4,7 +4,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.nbt.ListTag;
 import net.minecraft.world.item.ItemStack;
 
-public class utils {
+public class Utils {
     // 计算物品上所有附魔的等级总和
     public static int getTotalEnchantmentLevel(ItemStack stack) {
         int totalLevel = 0;

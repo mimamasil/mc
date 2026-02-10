@@ -1,0 +1,39 @@
+{
+  "type": "enchantedmod:treasure_loot",
+  "conditions": [
+    {
+      "condition": "forge:loot_table_id",
+      "loot_table_id": "minecraft:chests/end_city_treasure"
+    }
+  ],
+  "entries": [
+    {
+      "type": "ENCHANTED_BOOK",
+      "enchantments": [
+        "enchantedmod:experience_gain",
+        "enchantedmod:armor_reinforcement",
+        "enchantedmod:power_boost"
+      ],
+      "level_min": 1,
+      "level_max": 5,
+      "weight": 3.0
+    },
+    {
+      "type": "ITEM",
+      "item": "minecraft:diamond",
+      "count_min": 3,
+      "count_max": 8,
+      "weight": 1.0
+    },
+    {
+      "type": "ENCHANTED_ITEM",
+      "item": "minecraft:diamond_sword",
+      "item_enchantments": {
+        "minecraft:sharpness": 5,
+        "minecraft:unbreaking": 3
+      },
+      "weight": 0.5
+    }
+  ],
+  "chance": 0.5
+}
