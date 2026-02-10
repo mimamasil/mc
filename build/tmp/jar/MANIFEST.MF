@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+Specification-Title: enchantedmod
+Specification-Vendor: miru
+Specification-Version: 1
+Implementation-Title: mc
+Implementation-Version: 1.0.0
+Implementation-Vendor: miru
+Implementation-Timestamp: 2026-01-21T14:37:42+0800
+MixinConnector: com.enchantment.MixinConnector
+
